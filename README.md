@@ -15,7 +15,7 @@ A lightweight Python and Streamlit prototype simulating Product Security Operati
 
 ## Quick Start
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/anwarvujji01-sketch/securecert-ops.git
 cd securecert-ops
 python -m venv venv
 .\venv\Scripts\activate
