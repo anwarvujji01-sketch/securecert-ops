@@ -1,0 +1,42 @@
+[
+  {
+    "Ticket ID": "PKI-101",
+    "Requestor": "dev-team-alpha",
+    "Common Name": "iot-edge-01.lab.local",
+    "Request Type": "Enrollment",
+    "Status": "Completed",
+    "SLA Hours": 24,
+    "Checklist Verified": true,
+    "Created Date": "2026-12-04"
+  },
+  {
+    "Ticket ID": "PKI-102",
+    "Requestor": "release-eng",
+    "Common Name": "firmware-signer.lab.local",
+    "Request Type": "Renewal",
+    "Status": "In Progress",
+    "SLA Hours": 12,
+    "Checklist Verified": true,
+    "Created Date": "2026-12-05"
+  },
+  {
+    "Ticket ID": "PKI-103",
+    "Requestor": "sec-ops",
+    "Common Name": "legacy-portal.lab.local",
+    "Request Type": "Revocation",
+    "Status": "Pending Approval",
+    "SLA Hours": 4,
+    "Checklist Verified": false,
+    "Created Date": "2026-12-06"
+  },
+  {
+    "Ticket ID": "PKI-104",
+    "Requestor": "cloud-infra",
+    "Common Name": "api-gateway.lab.local",
+    "Request Type": "Replacement",
+    "Status": "Completed",
+    "SLA Hours": 24,
+    "Checklist Verified": true,
+    "Created Date": "2026-12-01"
+  }
+]

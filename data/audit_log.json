@@ -1,0 +1,164 @@
+[
+  {
+    "Timestamp": "2026-12-06 16:14:36",
+    "Action": "SIG_VERIFY_FAIL",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Verification failed for firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:14:29",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:14:28",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:14:05",
+    "Action": "SIG_VERIFY_PASS",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Verified firmware_v1.0_test.txt: VALID"
+  },
+  {
+    "Timestamp": "2026-12-06 16:14:04",
+    "Action": "ARTIFACT_RESIGNED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Reset and re-signed firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:14:02",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:50",
+    "Action": "SIG_VERIFY_PASS",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Verified firmware_v1.0_test.txt: VALID"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:49",
+    "Action": "ARTIFACT_RESIGNED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Reset and re-signed firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:47",
+    "Action": "SIG_VERIFY_FAIL",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Verification failed for firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:47",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:45",
+    "Action": "SIG_VERIFY_PASS",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Verified firmware_v1.0_test.txt: VALID"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:44",
+    "Action": "ARTIFACT_RESIGNED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Reset and re-signed firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:42",
+    "Action": "SIG_VERIFY_FAIL",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Verification failed for firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:39",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:33",
+    "Action": "SIG_VERIFY_FAIL",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Verification failed for firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:31",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:11:23",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:10:19",
+    "Action": "REQUEST_APPROVED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Completed PKI-101 (Enrollment for iot-edge-01.lab.local)"
+  },
+  {
+    "Timestamp": "2026-12-06 16:00:44",
+    "Action": "ARTIFACT_RESIGNED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Reset and re-signed firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:00:41",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:00:22",
+    "Action": "SIG_VERIFY_PASS",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Verified firmware_v1.0_test.txt: VALID"
+  },
+  {
+    "Timestamp": "2026-12-06 16:00:21",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 16:00:18",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 15:59:10",
+    "Action": "ARTIFACT_RESIGNED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Reset and re-signed firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 15:59:06",
+    "Action": "TAMPER_SIMULATED",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Injected unauthorized change into firmware_v1.0_test.txt"
+  },
+  {
+    "Timestamp": "2026-12-06 15:59:03",
+    "Action": "SIG_VERIFY_PASS",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Verified firmware_v1.0_test.txt: VALID"
+  },
+  {
+    "Timestamp": "2026-12-06 15:54:54",
+    "Action": "SYSTEM_INIT",
+    "Actor": "Security_Ops_Analyst",
+    "Details": "Initialized 3 test certificates and signed firmware_v1.0_test.txt"
+  }
+]
